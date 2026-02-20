@@ -1,0 +1,26 @@
+# LangChain Core
+langchain
+langchain-core
+
+# OpenAI Integration
+langchain-openai
+openai
+
+
+
+
+
+
+
+
+# Enviorment Varaible Mangaement 
+python-dotenv
+
+
+
+# Install Pydantic for data validation
+Pydantic
+
+
+# Instgall feedparser for rss read
+feedparser
